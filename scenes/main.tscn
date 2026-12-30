@@ -1,12 +1,12 @@
-[gd_scene load_steps=15 format=3 uid="uid://cs7xrk28v8act"]
+[gd_scene format=3 uid="uid://cs7xrk28v8act"]
 
-[ext_resource type="Script" path="res://scenes/main.gd" id="1_lbbsj"]
+[ext_resource type="Script" uid="uid://b73tiyppgtie5" path="res://scenes/main.gd" id="1_lbbsj"]
 [ext_resource type="PackedScene" uid="uid://duux08b0j1brq" path="res://scenes/big_cube.tscn" id="2_vrqpa"]
-[ext_resource type="Script" path="res://scenes/orbiting_camera.gd" id="3_imujc"]
-[ext_resource type="Script" path="res://scenes/UI.gd" id="4_g6qdy"]
+[ext_resource type="Script" uid="uid://w4jedc7pv74p" path="res://scenes/orbiting_camera.gd" id="3_imujc"]
+[ext_resource type="Script" uid="uid://badmjrywbronj" path="res://scenes/UI.gd" id="4_g6qdy"]
 [ext_resource type="PackedScene" uid="uid://dfknx5u3yhl8y" path="res://scenes/color_map.tscn" id="5_3m2rh"]
 [ext_resource type="Texture2D" uid="uid://dqoxntu2lo6y6" path="res://assets/mid-edge.png" id="6_rgmga"]
-[ext_resource type="Script" path="res://scenes/Support.gd" id="6_yx4e8"]
+[ext_resource type="Script" uid="uid://m3e8teh6cutn" path="res://scenes/Support.gd" id="6_yx4e8"]
 [ext_resource type="Texture2D" uid="uid://bark3whhet5bm" path="res://assets/cross.png" id="7_cufek"]
 [ext_resource type="StyleBox" uid="uid://c8yjwixda7sfl" path="res://scenes/label.stylebox" id="7_fv5dd"]
 [ext_resource type="PackedScene" uid="uid://0djlny363s4d" path="res://scenes/sequence.tscn" id="7_kilku"]
@@ -21,170 +21,170 @@ content_margin_right = 5.0
 content_margin_bottom = 5.0
 bg_color = Color(0.141176, 0.141176, 0.141176, 1)
 
-[node name="Main" type="MarginContainer"]
+[node name="Main" type="MarginContainer" unique_id=1362811556]
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 script = ExtResource("1_lbbsj")
 
-[node name="C" type="HBoxContainer" parent="."]
+[node name="C" type="HBoxContainer" parent="." unique_id=1557372804]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="ColorMap" parent="C" instance=ExtResource("5_3m2rh")]
+[node name="ColorMap" parent="C" unique_id=2032088629 instance=ExtResource("5_3m2rh")]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="SVP" type="SubViewportContainer" parent="C"]
+[node name="SVP" type="SubViewportContainer" parent="C" unique_id=586722644]
 unique_name_in_owner = true
 layout_mode = 2
 
-[node name="VP" type="SubViewport" parent="C/SVP"]
+[node name="VP" type="SubViewport" parent="C/SVP" unique_id=1167362305]
 transparent_bg = true
 handle_input_locally = false
 size = Vector2i(400, 400)
 render_target_update_mode = 4
 
-[node name="BigCube" parent="C/SVP/VP" instance=ExtResource("2_vrqpa")]
+[node name="BigCube" parent="C/SVP/VP" unique_id=393849249 instance=ExtResource("2_vrqpa")]
 
-[node name="Pivot" type="Marker3D" parent="C/SVP/VP/BigCube"]
+[node name="Pivot" type="Marker3D" parent="C/SVP/VP/BigCube" unique_id=1575672498]
 unique_name_in_owner = true
 rotation_edit_mode = 2
 script = ExtResource("3_imujc")
 
-[node name="Camera" type="Camera3D" parent="C/SVP/VP/BigCube/Pivot"]
+[node name="Camera" type="Camera3D" parent="C/SVP/VP/BigCube/Pivot" unique_id=919331629]
 unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 6)
 
-[node name="Light" type="DirectionalLight3D" parent="C/SVP/VP/BigCube/Pivot/Camera"]
+[node name="Light" type="DirectionalLight3D" parent="C/SVP/VP/BigCube/Pivot/Camera" unique_id=85415268]
 
-[node name="UI" type="VBoxContainer" parent="C"]
+[node name="UI" type="VBoxContainer" parent="C" unique_id=2132571616]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 10
 script = ExtResource("4_g6qdy")
 
-[node name="Grid" type="GridContainer" parent="C/UI"]
+[node name="Grid" type="GridContainer" parent="C/UI" unique_id=373867016]
 layout_mode = 2
 theme_override_constants/h_separation = 5
 theme_override_constants/v_separation = 5
 columns = 3
 
-[node name="Sp" type="Control" parent="C/UI/Grid"]
+[node name="Sp" type="Control" parent="C/UI/Grid" unique_id=1252372181]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="U" type="Button" parent="C/UI/Grid"]
+[node name="U" type="Button" parent="C/UI/Grid" unique_id=1496848579]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 button_mask = 7
 text = "U"
 
-[node name="Sp2" type="Control" parent="C/UI/Grid"]
+[node name="Sp2" type="Control" parent="C/UI/Grid" unique_id=1386485704]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="L" type="Button" parent="C/UI/Grid"]
+[node name="L" type="Button" parent="C/UI/Grid" unique_id=1326865489]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 8
 button_mask = 7
 text = "L"
 
-[node name="F" type="Button" parent="C/UI/Grid"]
+[node name="F" type="Button" parent="C/UI/Grid" unique_id=1130472730]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 button_mask = 7
 text = "F"
 
-[node name="R" type="Button" parent="C/UI/Grid"]
+[node name="R" type="Button" parent="C/UI/Grid" unique_id=560484234]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 size_flags_horizontal = 0
 button_mask = 7
 text = "R"
 
-[node name="Sp3" type="Control" parent="C/UI/Grid"]
+[node name="Sp3" type="Control" parent="C/UI/Grid" unique_id=79225068]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 
-[node name="D" type="Button" parent="C/UI/Grid"]
+[node name="D" type="Button" parent="C/UI/Grid" unique_id=267441352]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 button_mask = 7
 text = "D"
 
-[node name="Sp4" type="Control" parent="C/UI/Grid"]
+[node name="Sp4" type="Control" parent="C/UI/Grid" unique_id=1846363253]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 
-[node name="Sp5" type="Control" parent="C/UI/Grid"]
+[node name="Sp5" type="Control" parent="C/UI/Grid" unique_id=1677796252]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 
-[node name="B" type="Button" parent="C/UI/Grid"]
+[node name="B" type="Button" parent="C/UI/Grid" unique_id=1247672970]
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
 button_mask = 7
 text = "B
 "
 
-[node name="Reset" type="Button" parent="C/UI"]
+[node name="Reset" type="Button" parent="C/UI" unique_id=1157757647]
 layout_mode = 2
 text = "Reset"
 
-[node name="Scramble" type="Button" parent="C/UI"]
+[node name="Scramble" type="Button" parent="C/UI" unique_id=1636179131]
 layout_mode = 2
 text = "Scramble"
 
-[node name="Solve" type="Button" parent="C/UI"]
+[node name="Solve" type="Button" parent="C/UI" unique_id=1007560340]
 layout_mode = 2
 text = "Solve"
 
-[node name="Tools" type="HBoxContainer" parent="C/UI"]
+[node name="Tools" type="HBoxContainer" parent="C/UI" unique_id=209343190]
 layout_mode = 2
 
-[node name="MidEdges" type="Button" parent="C/UI/Tools"]
+[node name="MidEdges" type="Button" parent="C/UI/Tools" unique_id=1741597925]
 layout_mode = 2
 tooltip_text = "2nd layer edges"
 icon = ExtResource("6_rgmga")
 
-[node name="Cross" type="Button" parent="C/UI/Tools"]
+[node name="Cross" type="Button" parent="C/UI/Tools" unique_id=1792800042]
 layout_mode = 2
 tooltip_text = "Yellow cross"
 icon = ExtResource("7_cufek")
 
-[node name="TopEdges" type="Button" parent="C/UI/Tools"]
+[node name="TopEdges" type="Button" parent="C/UI/Tools" unique_id=653655317]
 layout_mode = 2
 tooltip_text = "Top edges"
 icon = ExtResource("8_40gr6")
 
-[node name="TopCorners" type="Button" parent="C/UI/Tools"]
+[node name="TopCorners" type="Button" parent="C/UI/Tools" unique_id=72745273]
 layout_mode = 2
 tooltip_text = "Top corner positions"
 icon = ExtResource("9_sr31l")
 
-[node name="CornerSpin" type="Button" parent="C/UI/Tools"]
+[node name="CornerSpin" type="Button" parent="C/UI/Tools" unique_id=1094800254]
 layout_mode = 2
 tooltip_text = "Top corner orientation"
 icon = ExtResource("10_n0pko")
 
-[node name="Sequence" type="Button" parent="C/UI"]
+[node name="Sequence" type="Button" parent="C/UI" unique_id=1615362759]
 layout_mode = 2
 text = "Run Sequence"
 
-[node name="Help" type="Button" parent="C/UI"]
+[node name="Help" type="Button" parent="C/UI" unique_id=1103069767]
 layout_mode = 2
 text = "Help"
 
-[node name="HB" type="HBoxContainer" parent="C/UI"]
+[node name="HB" type="HBoxContainer" parent="C/UI" unique_id=2050424648]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="SpeedSlider" type="HSlider" parent="C/UI/HB"]
+[node name="SpeedSlider" type="HSlider" parent="C/UI/HB" unique_id=372972638]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
@@ -193,14 +193,14 @@ min_value = 1.0
 max_value = 9.0
 value = 1.0
 
-[node name="ColorPicker" type="ColorPickerButton" parent="C/UI/HB"]
+[node name="ColorPicker" type="ColorPickerButton" parent="C/UI/HB" unique_id=1801863029]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(20, 0)
 layout_mode = 2
 color = Color(0, 0, 0, 0)
 edit_alpha = false
 
-[node name="Info" type="AcceptDialog" parent="."]
+[node name="Info" type="AcceptDialog" parent="." unique_id=181383104]
 title = "Instructions"
 size = Vector2i(552, 389)
 theme_override_styles/panel = SubResource("StyleBoxFlat_h34t6")
@@ -218,13 +218,13 @@ Shift click or right mouse button for anti-clockwise rotation.
 Crtl click or middle mouse button to align the cube with face forward.
 Esc to quit."
 
-[node name="Support" type="PopupPanel" parent="."]
+[node name="Support" type="PopupPanel" parent="." unique_id=1938012821]
 title = "Extra Features"
 size = Vector2i(552, 300)
 theme_override_styles/panel = SubResource("StyleBoxFlat_h34t6")
 script = ExtResource("6_yx4e8")
 
-[node name="Text" type="RichTextLabel" parent="Support"]
+[node name="Text" type="RichTextLabel" parent="Support" unique_id=1773007907]
 offset_left = 5.0
 offset_top = 5.0
 offset_right = 547.0
@@ -238,58 +238,58 @@ Best regards,
 
 Andrew Wilkes"
 
-[node name="Overlay" type="CanvasLayer" parent="."]
+[node name="Overlay" type="CanvasLayer" parent="." unique_id=1508192118]
 
-[node name="SUI" type="VBoxContainer" parent="Overlay"]
+[node name="SUI" type="VBoxContainer" parent="Overlay" unique_id=1867660285]
 unique_name_in_owner = true
 offset_right = 400.0
 offset_bottom = 123.0
 mouse_filter = 2
 
-[node name="Gap" type="Control" parent="Overlay/SUI"]
+[node name="Gap" type="Control" parent="Overlay/SUI" unique_id=836111537]
 custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 
-[node name="C" type="CenterContainer" parent="Overlay/SUI"]
+[node name="C" type="CenterContainer" parent="Overlay/SUI" unique_id=724970114]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 
-[node name="Note" type="Label" parent="Overlay/SUI/C"]
+[node name="Note" type="Label" parent="Overlay/SUI/C" unique_id=776525452]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_styles/normal = ExtResource("7_fv5dd")
 text = "Text"
 
-[node name="SP" type="Control" parent="Overlay/SUI"]
+[node name="SP" type="Control" parent="Overlay/SUI" unique_id=328723537]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_filter = 2
 
-[node name="C2" type="CenterContainer" parent="Overlay/SUI"]
+[node name="C2" type="CenterContainer" parent="Overlay/SUI" unique_id=1890726516]
 custom_minimum_size = Vector2(400, 0)
 layout_mode = 2
 
-[node name="HB" type="HBoxContainer" parent="Overlay/SUI/C2"]
+[node name="HB" type="HBoxContainer" parent="Overlay/SUI/C2" unique_id=1855858398]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Step" type="Button" parent="Overlay/SUI/C2/HB"]
+[node name="Step" type="Button" parent="Overlay/SUI/C2/HB" unique_id=55548124]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Step"
 
-[node name="Play" type="Button" parent="Overlay/SUI/C2/HB"]
+[node name="Play" type="Button" parent="Overlay/SUI/C2/HB" unique_id=2087381483]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(56, 0)
 layout_mode = 2
 text = "Play"
 
-[node name="Stop" type="Button" parent="Overlay/SUI/C2/HB"]
+[node name="Stop" type="Button" parent="Overlay/SUI/C2/HB" unique_id=110821449]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Stop"
 
-[node name="CounterContainer" type="HBoxContainer" parent="Overlay"]
+[node name="CounterContainer" type="HBoxContainer" parent="Overlay" unique_id=1061939699]
 unique_name_in_owner = true
 offset_left = 20.0
 offset_top = 20.0
@@ -297,26 +297,26 @@ offset_right = 654.0
 offset_bottom = 46.0
 theme_override_constants/separation = 10
 
-[node name="Sp1" type="Control" parent="Overlay/CounterContainer"]
+[node name="Sp1" type="Control" parent="Overlay/CounterContainer" unique_id=968147773]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Counter" type="Label" parent="Overlay/CounterContainer"]
+[node name="Counter" type="Label" parent="Overlay/CounterContainer" unique_id=383995127]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_styles/normal = ExtResource("7_fv5dd")
 text = "Count 12"
 
-[node name="StopCounting" type="Button" parent="Overlay/CounterContainer"]
+[node name="StopCounting" type="Button" parent="Overlay/CounterContainer" unique_id=981051043]
 unique_name_in_owner = true
 layout_mode = 2
 text = "Stop"
 
-[node name="Sp2" type="Control" parent="Overlay/CounterContainer"]
+[node name="Sp2" type="Control" parent="Overlay/CounterContainer" unique_id=597847767]
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Sequence" parent="." instance=ExtResource("7_kilku")]
+[node name="Sequence" parent="." unique_id=1107928565 instance=ExtResource("7_kilku")]
 visible = false
 
 [connection signal="value_changed" from="C/UI/HB/SpeedSlider" to="." method="_on_speed_slider_value_changed"]
