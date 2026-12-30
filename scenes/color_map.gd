@@ -2,7 +2,7 @@ extends Control
 
 signal map_changed
 
-const COLORS = [Color.YELLOW, Color.RED, Color.GREEN, Color.ORANGE_RED, Color.WHITE, Color.BLUE, Color.DARK_GRAY]
+const COLORS = [Color.WHITE, Color.ORANGE_RED, Color.GREEN, Color.RED, Color.YELLOW, Color.BLUE, Color.DARK_GRAY]
 
 # See coordinates diagram for index relationships in media folder
 # The _FACE_MAP constants are indexing the faces

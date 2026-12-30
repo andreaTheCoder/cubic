@@ -1,13 +1,14 @@
-[gd_scene load_steps=2 format=3 uid="uid://0djlny363s4d"]
+[gd_scene format=3 uid="uid://0djlny363s4d"]
 
-[ext_resource type="Script" path="res://scenes/sequence.gd" id="1_yc8bs"]
+[ext_resource type="Script" uid="uid://b5w1kmppo5ao0" path="res://scenes/sequence.gd" id="1_yc8bs"]
 
-[node name="Sequence" type="PopupPanel"]
+[node name="Sequence" type="PopupPanel" unique_id=200047453]
+oversampling_override = 1.0
 size = Vector2i(300, 250)
 visible = true
 script = ExtResource("1_yc8bs")
 
-[node name="M" type="MarginContainer" parent="."]
+[node name="M" type="MarginContainer" parent="." unique_id=440124358]
 offset_left = 4.0
 offset_top = 4.0
 offset_right = 296.0
@@ -17,45 +18,45 @@ theme_override_constants/margin_top = 21
 theme_override_constants/margin_right = 21
 theme_override_constants/margin_bottom = 21
 
-[node name="VB" type="VBoxContainer" parent="M"]
+[node name="VB" type="VBoxContainer" parent="M" unique_id=1005435818]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="S1" type="HBoxContainer" parent="M/VB"]
+[node name="S1" type="HBoxContainer" parent="M/VB" unique_id=1876938316]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Label" type="Label" parent="M/VB/S1"]
+[node name="Label" type="Label" parent="M/VB/S1" unique_id=995058012]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Order 1260
 RU2D'BD'"
 
-[node name="Play" type="Button" parent="M/VB/S1"]
+[node name="Play" type="Button" parent="M/VB/S1" unique_id=1120215679]
 layout_mode = 2
 text = "Play"
 
-[node name="S2" type="HBoxContainer" parent="M/VB"]
+[node name="S2" type="HBoxContainer" parent="M/VB" unique_id=141657816]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Custom" type="LineEdit" parent="M/VB/S2"]
+[node name="Custom" type="LineEdit" parent="M/VB/S2" unique_id=1313955280]
 layout_mode = 2
 size_flags_horizontal = 3
 placeholder_text = "Custom sequence"
 
-[node name="Play" type="Button" parent="M/VB/S2"]
+[node name="Play" type="Button" parent="M/VB/S2" unique_id=993425468]
 layout_mode = 2
 text = "Play"
 
-[node name="Spacer" type="Control" parent="M/VB"]
+[node name="Spacer" type="Control" parent="M/VB" unique_id=1795677823]
 layout_mode = 2
 
-[node name="Repeat" type="CheckBox" parent="M/VB"]
+[node name="Repeat" type="CheckBox" parent="M/VB" unique_id=558988802]
 layout_mode = 2
 text = "Repeat until solved"
 
-[node name="Close" type="Button" parent="M/VB"]
+[node name="Close" type="Button" parent="M/VB" unique_id=2032156036]
 layout_mode = 2
 text = "Close"
 

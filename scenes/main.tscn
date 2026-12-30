@@ -317,7 +317,6 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="Sequence" parent="." unique_id=1107928565 instance=ExtResource("7_kilku")]
-visible = false
 
 [connection signal="value_changed" from="C/UI/HB/SpeedSlider" to="." method="_on_speed_slider_value_changed"]
 [connection signal="color_changed" from="C/UI/HB/ColorPicker" to="." method="_on_color_picker_color_changed"]

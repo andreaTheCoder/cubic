@@ -10,7 +10,6 @@ func _ready():
 
 
 func play(node):
-	hide()
 	emit_signal("play_sequence", get_sequence(node), $M/VB/Repeat.button_pressed)
 
 
@@ -46,7 +45,3 @@ func parse_sequence(txt):
 				idx += 1
 		seq.append([face, dir])
 	return seq
-
-
-func _on_close_pressed():
-	hide()
